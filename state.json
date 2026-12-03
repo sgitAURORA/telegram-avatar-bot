@@ -1,8 +1,7 @@
 {
- "key": "night",
- "photo_id": 5219881915173775367,
+ "key": "golden_morning",
+ "photo_id": 5224198447500569771,
  "recent": [
-  "day/c259f3e6681776121022b756d9ec0054.jpg",
   "day/29f01945de3e2af2b9d517da3ce87337.jpg",
   "day/bea75286fbe3e32c85cc51c49a42acad.jpg",
   "day/0d59a17e63ec156d00ce04a70f286d74.jpg",
@@ -301,6 +300,7 @@
   "day/4631d036c7d2525e18bedaefb43a830a.jpg",
   "day/be024c3d4a93819465865ec28d834ef6.jpg",
   "blue_evening/443debd3d11a6cc5ba277e06209e2455.jpg",
-  "night/18303a951ddc6f902533c8b64a3a4b26.jpg"
+  "night/18303a951ddc6f902533c8b64a3a4b26.jpg",
+  "golden_morning/2c564a11170eccf05ebd479205e913ed.jpg"
  ]
 }
